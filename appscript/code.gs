@@ -153,7 +153,8 @@ function setupFromMenu() {
 
 // ======================= ชีต =======================
 function book_() {
-  const id = PropertiesService.getScriptProperties().getProperty('SPREADSHEET_ID');
+  // ชีตฐานข้อมูลเริ่มต้น / Default database sheet: "PDA Location Scan 2 - Database"
+  const id = PropertiesService.getScriptProperties().getProperty('SPREADSHEET_ID') || '1gzNJ1ja3Ci1AsMhajVtAADi71ywBE25DnhwN4KrhZTo';
   return id ? SpreadsheetApp.openById(id) : SpreadsheetApp.getActiveSpreadsheet();
 }
 
